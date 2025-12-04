@@ -1,0 +1,2 @@
+// Auto-generated file: D:\MyCode\zama\demo\frontend\web\src\import-api-hooks\types\account-mock.adoc
+// Generated at: 2025-10-16T05:42:55.875Z
